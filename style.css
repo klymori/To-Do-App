@@ -1,0 +1,36 @@
+body {
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+}
+.toDoList {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    width: 350px;
+}
+#input {
+    width: 65%;
+    padding: 10px;
+    font-size: 16px;
+    border: 3px solid blue;
+    border-radius: 8px;
+}
+#addBtn {
+    padding: 10px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.delete{
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+}
